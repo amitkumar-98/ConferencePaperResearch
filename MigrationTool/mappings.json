@@ -1,0 +1,59 @@
+{
+    "imports": {
+        "org.openqa.selenium.WebDriver": "com.microsoft.playwright.Page",
+        "org.openqa.selenium.WebElement": "com.microsoft.playwright.Locator",
+        "org.openqa.selenium.By": "",
+        "org.openqa.selenium.Alert": "com.microsoft.playwright.Dialog",
+        "org.openqa.selenium.chrome.ChromeDriver": "com.microsoft.playwright.Browser",
+        "org.openqa.selenium.chrome.ChromeOptions": "com.microsoft.playwright.BrowserType.LaunchOptions",
+        "org.openqa.selenium.firefox.FirefoxDriver": "com.microsoft.playwright.Browser",
+        "org.openqa.selenium.edge.EdgeDriver": "com.microsoft.playwright.Browser",
+        "org.openqa.selenium.support.ui.Select": "",
+        "org.openqa.selenium.support.ui.WebDriverWait": "",
+        "org.openqa.selenium.support.ui.ExpectedConditions": "",
+        "io.github.bonigarcia.wdm.WebDriverManager": ""
+    },
+    "playwright_imports": [
+        "com.microsoft.playwright.Playwright",
+        "com.microsoft.playwright.Browser",
+        "com.microsoft.playwright.BrowserContext",
+        "com.microsoft.playwright.BrowserType",
+        "com.microsoft.playwright.Page",
+        "com.microsoft.playwright.Locator",
+        "com.microsoft.playwright.options.SelectOption"
+    ],
+    "locator_strategies": {
+        "By.id": "#{value}",
+        "By.className": ".{value}",
+        "By.cssSelector": "{value}",
+        "By.xpath": "xpath={value}",
+        "By.name": "[name='{value}']",
+        "By.tagName": "{value}",
+        "By.linkText": "text={value}",
+        "By.partialLinkText": "text={value}"
+    },
+    "action_mappings": {
+        ".sendKeys(": ".fill(",
+        ".getText()": ".textContent()",
+        ".isDisplayed()": ".isVisible()",
+        ".isSelected()": ".isChecked()",
+        ".isEnabled()": ".isEnabled()",
+        ".clear()": ".clear()",
+        ".click()": ".click()",
+        ".getAttribute(": ".getAttribute(",
+        ".getCssValue(": ".evaluate("
+    },
+    "driver_mappings": {
+        "driver.get(": "page.navigate(",
+        "driver.getTitle()": "page.title()",
+        "driver.getCurrentUrl()": "page.url()",
+        "driver.getPageSource()": "page.content()",
+        "driver.navigate().back()": "page.goBack()",
+        "driver.navigate().forward()": "page.goForward()",
+        "driver.navigate().refresh()": "page.reload()",
+        "driver.manage().deleteAllCookies()": "context.clearCookies()",
+        "driver.manage().window().maximize()": "",
+        "driver.quit()": "closeBrowser()",
+        "driver.close()": "page.close()"
+    }
+}

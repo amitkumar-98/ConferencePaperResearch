@@ -1,0 +1,128 @@
+======================================================================
+SELENIUM TO PLAYWRIGHT MIGRATION REPORT
+Generated: 2026-02-23 16:26:21
+======================================================================
+Files Processed : 12
+Files Modified  : 12
+Files Skipped   : 3
+Total Changes   : 77
+
+CHANGES BY FILE:
+--------------------------------------------------
+
+  pom.xml:
+    - Generated Playwright pom.xml (selenium/webdrivermanager removed, playwright added)
+
+  AlertsPage.java:
+    - Import replaced: import\s+org\.openqa\.selenium\.WebDrive...
+    - Import replaced: import\s+org\.openqa\.selenium\.By;\n?...
+    - Import replaced: import\s+org\.openqa\.selenium\.Alert;\n...
+    - Field: WebDriver driver -> Page page
+    - All driver. references -> page.
+    - Locator declarations: By.xxx -> String (1 locators)
+    - Locator declarations: By.xxx -> String (3 locators)
+    - findElement(x) -> page.locator(x)
+    - sendKeys -> fill
+    - getText() -> textContent()
+    - Alert handling flagged for manual review (Playwright uses page.onDialog)
+
+  CheckboxPage.java:
+    - Import replaced: import\s+org\.openqa\.selenium\.WebDrive...
+    - Import replaced: import\s+org\.openqa\.selenium\.WebEleme...
+    - Import replaced: import\s+org\.openqa\.selenium\.By;\n?...
+    - Field: WebDriver driver -> Page page
+    - All driver. references -> page.
+    - Locator declarations: By.xxx -> String (1 locators)
+    - Locator declarations: By.xxx -> String (1 locators)
+    - findElement(x) -> page.locator(x)
+    - findElements(x) -> page.locator(x).all()
+    - getText() -> textContent()
+    - isSelected() -> isChecked()
+
+  DropdownPage.java:
+    - Import replaced: import\s+org\.openqa\.selenium\.WebDrive...
+    - Import replaced: import\s+org\.openqa\.selenium\.WebEleme...
+    - Import replaced: import\s+org\.openqa\.selenium\.By;\n?...
+    - Import replaced: import\s+org\.openqa\.selenium\.support\...
+    - Field: WebDriver driver -> Page page
+    - All driver. references -> page.
+    - Locator declarations: By.xxx -> String (1 locators)
+    - Locator declarations: By.xxx -> String (1 locators)
+    - findElement(x) -> page.locator(x)
+    - getText() -> textContent()
+    - selectByVisibleText -> selectOption (locator: dropdownSelect)
+    - selectByVisibleText -> selectOption (locator: dropdownSelect)
+    - selectByVisibleText -> selectOption (locator: dropdownSelect)
+    - selectByVisibleText -> selectOption (locator: dropdownSelect)
+    - Select dropdown handling migrated to Playwright
+
+  DynamicLoadingPage.java:
+    - Import replaced: import\s+org\.openqa\.selenium\.WebDrive...
+    - Import replaced: import\s+org\.openqa\.selenium\.By;\n?...
+    - Import replaced: import\s+org\.openqa\.selenium\.support\...
+    - Import replaced: import\s+org\.openqa\.selenium\.support\...
+    - Import replaced: import\s+java\.time\.Duration;\n?...
+    - Field: WebDriver driver -> Page page
+    - All driver. references -> page.
+    - Locator declarations: By.xxx -> String (1 locators)
+    - Locator declarations: By.xxx -> String (2 locators)
+    - findElement(x) -> page.locator(x)
+    - getText() -> textContent()
+    - isDisplayed() -> isVisible()
+    - Explicit waits -> Playwright waitFor()
+
+  HomePage.java:
+    - Import replaced: import\s+org\.openqa\.selenium\.WebDrive...
+    - Import replaced: import\s+org\.openqa\.selenium\.WebEleme...
+    - Import replaced: import\s+org\.openqa\.selenium\.By;\n?...
+    - Field: WebDriver driver -> Page page
+    - All driver. references -> page.
+    - Locator declarations: By.xxx -> String (3 locators)
+    - findElement(x) -> page.locator(x)
+    - findElements(x) -> page.locator(x).all()
+    - getText() -> textContent()
+
+  LoginPage.java:
+    - Import replaced: import\s+org\.openqa\.selenium\.WebDrive...
+    - Import replaced: import\s+org\.openqa\.selenium\.By;\n?...
+    - Field: WebDriver driver -> Page page
+    - All driver. references -> page.
+    - Locator declarations: By.xxx -> String (3 locators)
+    - Locator declarations: By.xxx -> String (2 locators)
+    - findElement(x) -> page.locator(x)
+    - sendKeys -> fill
+    - getText() -> textContent()
+    - isDisplayed() -> isVisible()
+    - Removed .clear() calls (Playwright fill() auto-clears)
+
+  BaseTest.java:
+    - Completely rewritten BaseTest for Playwright (Browser, BrowserContext, Page lifecycle)
+
+  AlertsTests.java:
+    - Changed Page Object constructors: driver -> page
+
+  CheckboxTests.java:
+    - Changed Page Object constructors: driver -> page
+
+  DropdownTests.java:
+    - Changed Page Object constructors: driver -> page
+
+  DynamicLoadingTests.java:
+    - Changed Page Object constructors: driver -> page
+
+  LoginTests.java:
+    - Changed Page Object constructors: driver -> page
+
+
+WARNINGS (Manual Review Required):
+--------------------------------------------------
+  ⚠ AlertsPage.java: Alert/Dialog handling requires manual review. Playwright uses event-based dialog handling (page.onDialog) instead of switchTo().alert().
+
+======================================================================
+POST-MIGRATION STEPS:
+1. Install Playwright browsers: mvn exec:java -e -D exec.mainClass=com.microsoft.playwright.CLI -D exec.args="install"
+2. Review all files marked with warnings above
+3. Alert/Dialog handling needs manual restructuring (Playwright uses event-based approach)
+4. Review Select/Dropdown migrations for correctness
+5. Run tests: mvn clean test
+======================================================================

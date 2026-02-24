@@ -1,0 +1,155 @@
+2026-02-23 15:14:18.165 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ╔══════════════════════════════════════════════════════════════════╗
+2026-02-23 15:14:18.174 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ║                    SUITE EXECUTION STARTED                      ║
+2026-02-23 15:14:18.175 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ╠══════════════════════════════════════════════════════════════════╣
+2026-02-23 15:14:18.216 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ║  Suite Name : Selenium Automation Suite
+2026-02-23 15:14:18.220 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ║  Start Time : 2026-02-23 15:14:18.153
+2026-02-23 15:14:18.221 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ╚══════════════════════════════════════════════════════════════════╝
+2026-02-23 15:14:22.288 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - [RESOURCES AT SUITE START] CPU Usage: 7.90% | System Memory: 14039 MB used / 16068 MB total (87.37%) | JVM Heap: 21 MB used / 4018 MB max
+2026-02-23 15:14:22.315 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - 
+2026-02-23 15:14:22.315 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ┌──────────────────────────────────────────────────────────────────┐
+2026-02-23 15:14:22.316 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  TEST CLASS STARTED: LoginTests
+2026-02-23 15:14:22.316 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  Full Class: com.automation.tests.LoginTests
+2026-02-23 15:14:22.316 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - └──────────────────────────────────────────────────────────────────┘
+2026-02-23 15:14:22.317 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - [RESOURCES - LoginTests START] CPU Usage: 0.00% | System Memory: 14039 MB used / 16068 MB total (87.37%) | JVM Heap: 21 MB used / 4018 MB max
+2026-02-23 15:14:39.810 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ▶ STARTING TEST: LoginTests.testSuccessfulLogin
+2026-02-23 15:14:39.814 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Description: Verify successful login with valid credentials
+2026-02-23 15:14:40.054 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES BEFORE TEST] CPU Usage: 80.51% | System Memory: 13771 MB used / 16068 MB total (85.71%) | JVM Heap: 24 MB used / 4018 MB max
+2026-02-23 15:14:42.561 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ■ PASSED ✓ : LoginTests.testSuccessfulLogin
+2026-02-23 15:14:42.561 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Test Execution Time: 2.751s
+2026-02-23 15:14:42.587 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES AFTER TEST] CPU Usage: 83.77% | System Memory: 13815 MB used / 16068 MB total (85.98%) | JVM Heap: 27 MB used / 4018 MB max
+2026-02-23 15:14:42.588 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─
+2026-02-23 15:14:57.936 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ▶ STARTING TEST: LoginTests.testFailedLogin
+2026-02-23 15:14:57.937 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Description: Verify login failure with invalid credentials
+2026-02-23 15:14:57.959 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES BEFORE TEST] CPU Usage: 77.24% | System Memory: 13322 MB used / 16068 MB total (82.91%) | JVM Heap: 32 MB used / 4018 MB max
+2026-02-23 15:14:59.774 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ■ PASSED ✓ : LoginTests.testFailedLogin
+2026-02-23 15:14:59.774 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Test Execution Time: 1.838s
+2026-02-23 15:14:59.790 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES AFTER TEST] CPU Usage: 67.37% | System Memory: 13315 MB used / 16068 MB total (82.86%) | JVM Heap: 22 MB used / 4018 MB max
+2026-02-23 15:14:59.791 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─
+2026-02-23 15:15:01.664 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ┌──────────────────────────────────────────────────────────────────┐
+2026-02-23 15:15:01.664 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  TEST CLASS FINISHED: LoginTests
+2026-02-23 15:15:01.665 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  Class Execution Time: 39.349s
+2026-02-23 15:15:01.665 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - └──────────────────────────────────────────────────────────────────┘
+2026-02-23 15:15:01.679 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - [RESOURCES - LoginTests END] CPU Usage: 90.23% | System Memory: 13075 MB used / 16068 MB total (81.37%) | JVM Heap: 23 MB used / 4018 MB max
+2026-02-23 15:15:01.684 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - 
+2026-02-23 15:15:01.684 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ┌──────────────────────────────────────────────────────────────────┐
+2026-02-23 15:15:01.685 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  TEST CLASS STARTED: CheckboxTests
+2026-02-23 15:15:01.685 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  Full Class: com.automation.tests.CheckboxTests
+2026-02-23 15:15:01.685 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - └──────────────────────────────────────────────────────────────────┘
+2026-02-23 15:15:01.685 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - [RESOURCES - CheckboxTests START] CPU Usage: 0.00% | System Memory: 13075 MB used / 16068 MB total (81.37%) | JVM Heap: 23 MB used / 4018 MB max
+2026-02-23 15:15:13.166 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ▶ STARTING TEST: CheckboxTests.testCheckboxDefaultState
+2026-02-23 15:15:13.166 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Description: Verify default state of checkboxes on page load
+2026-02-23 15:15:13.179 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES BEFORE TEST] CPU Usage: 80.30% | System Memory: 13269 MB used / 16068 MB total (82.58%) | JVM Heap: 27 MB used / 4018 MB max
+2026-02-23 15:15:13.309 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ■ PASSED ✓ : CheckboxTests.testCheckboxDefaultState
+2026-02-23 15:15:13.309 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Test Execution Time: 143ms
+2026-02-23 15:15:13.309 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES AFTER TEST] CPU Usage: 0.00% | System Memory: 13269 MB used / 16068 MB total (82.58%) | JVM Heap: 28 MB used / 4018 MB max
+2026-02-23 15:15:13.311 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─
+2026-02-23 15:15:26.125 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ▶ STARTING TEST: CheckboxTests.testCheckboxToggle
+2026-02-23 15:15:26.125 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Description: Verify toggling checkboxes changes their state
+2026-02-23 15:15:26.162 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES BEFORE TEST] CPU Usage: 62.62% | System Memory: 13236 MB used / 16068 MB total (82.38%) | JVM Heap: 21 MB used / 4018 MB max
+2026-02-23 15:15:26.726 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ■ PASSED ✓ : CheckboxTests.testCheckboxToggle
+2026-02-23 15:15:26.726 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Test Execution Time: 601ms
+2026-02-23 15:15:26.761 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES AFTER TEST] CPU Usage: 68.82% | System Memory: 13254 MB used / 16068 MB total (82.48%) | JVM Heap: 22 MB used / 4018 MB max
+2026-02-23 15:15:26.761 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─
+2026-02-23 15:15:27.292 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ┌──────────────────────────────────────────────────────────────────┐
+2026-02-23 15:15:27.293 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  TEST CLASS FINISHED: CheckboxTests
+2026-02-23 15:15:27.293 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  Class Execution Time: 25.608s
+2026-02-23 15:15:27.293 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - └──────────────────────────────────────────────────────────────────┘
+2026-02-23 15:15:27.302 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - [RESOURCES - CheckboxTests END] CPU Usage: 84.45% | System Memory: 13020 MB used / 16068 MB total (81.03%) | JVM Heap: 23 MB used / 4018 MB max
+2026-02-23 15:15:27.303 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - 
+2026-02-23 15:15:27.303 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ┌──────────────────────────────────────────────────────────────────┐
+2026-02-23 15:15:27.304 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  TEST CLASS STARTED: DropdownTests
+2026-02-23 15:15:27.304 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  Full Class: com.automation.tests.DropdownTests
+2026-02-23 15:15:27.304 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - └──────────────────────────────────────────────────────────────────┘
+2026-02-23 15:15:27.305 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - [RESOURCES - DropdownTests START] CPU Usage: 0.00% | System Memory: 13020 MB used / 16068 MB total (81.03%) | JVM Heap: 23 MB used / 4018 MB max
+2026-02-23 15:15:38.814 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ▶ STARTING TEST: DropdownTests.testDropdownDefaultOption
+2026-02-23 15:15:38.814 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Description: Verify default selected option in dropdown
+2026-02-23 15:15:38.820 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES BEFORE TEST] CPU Usage: 63.89% | System Memory: 13121 MB used / 16068 MB total (81.66%) | JVM Heap: 27 MB used / 4018 MB max
+2026-02-23 15:15:38.895 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ■ PASSED ✓ : DropdownTests.testDropdownDefaultOption
+2026-02-23 15:15:38.911 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Test Execution Time: 85ms
+2026-02-23 15:15:38.911 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES AFTER TEST] CPU Usage: 0.00% | System Memory: 13121 MB used / 16068 MB total (81.66%) | JVM Heap: 28 MB used / 4018 MB max
+2026-02-23 15:15:38.911 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─
+2026-02-23 15:15:49.203 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ▶ STARTING TEST: DropdownTests.testDropdownSelection
+2026-02-23 15:15:49.204 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Description: Verify selecting options from dropdown by visible text
+2026-02-23 15:15:49.211 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES BEFORE TEST] CPU Usage: 48.57% | System Memory: 13146 MB used / 16068 MB total (81.81%) | JVM Heap: 32 MB used / 4018 MB max
+2026-02-23 15:15:49.630 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ■ PASSED ✓ : DropdownTests.testDropdownSelection
+2026-02-23 15:15:49.630 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Test Execution Time: 427ms
+2026-02-23 15:15:49.637 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES AFTER TEST] CPU Usage: 45.21% | System Memory: 13149 MB used / 16068 MB total (81.83%) | JVM Heap: 24 MB used / 4018 MB max
+2026-02-23 15:15:49.637 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─
+2026-02-23 15:15:49.916 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ┌──────────────────────────────────────────────────────────────────┐
+2026-02-23 15:15:49.916 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  TEST CLASS FINISHED: DropdownTests
+2026-02-23 15:15:49.916 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  Class Execution Time: 22.613s
+2026-02-23 15:15:49.916 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - └──────────────────────────────────────────────────────────────────┘
+2026-02-23 15:15:49.917 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - [RESOURCES - DropdownTests END] CPU Usage: 0.00% | System Memory: 13149 MB used / 16068 MB total (81.83%) | JVM Heap: 25 MB used / 4018 MB max
+2026-02-23 15:15:49.917 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - 
+2026-02-23 15:15:49.917 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ┌──────────────────────────────────────────────────────────────────┐
+2026-02-23 15:15:49.917 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  TEST CLASS STARTED: AlertsTests
+2026-02-23 15:15:49.917 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  Full Class: com.automation.tests.AlertsTests
+2026-02-23 15:15:49.918 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - └──────────────────────────────────────────────────────────────────┘
+2026-02-23 15:15:49.918 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - [RESOURCES - AlertsTests START] CPU Usage: 0.00% | System Memory: 13149 MB used / 16068 MB total (81.83%) | JVM Heap: 25 MB used / 4018 MB max
+2026-02-23 15:15:59.727 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ▶ STARTING TEST: AlertsTests.testJSAlert
+2026-02-23 15:15:59.727 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Description: Verify handling a simple JS Alert
+2026-02-23 15:15:59.735 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES BEFORE TEST] CPU Usage: 52.62% | System Memory: 13059 MB used / 16068 MB total (81.27%) | JVM Heap: 30 MB used / 4018 MB max
+2026-02-23 15:15:59.883 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ■ PASSED ✓ : AlertsTests.testJSAlert
+2026-02-23 15:15:59.883 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Test Execution Time: 156ms
+2026-02-23 15:15:59.883 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES AFTER TEST] CPU Usage: 0.00% | System Memory: 13059 MB used / 16068 MB total (81.27%) | JVM Heap: 30 MB used / 4018 MB max
+2026-02-23 15:15:59.885 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─
+2026-02-23 15:16:15.478 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ▶ STARTING TEST: AlertsTests.testJSConfirmAccept
+2026-02-23 15:16:15.478 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Description: Verify accepting a JS Confirm dialog
+2026-02-23 15:16:15.486 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES BEFORE TEST] CPU Usage: 46.63% | System Memory: 13085 MB used / 16068 MB total (81.43%) | JVM Heap: 36 MB used / 4018 MB max
+2026-02-23 15:16:15.612 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ■ PASSED ✓ : AlertsTests.testJSConfirmAccept
+2026-02-23 15:16:15.612 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Test Execution Time: 134ms
+2026-02-23 15:16:15.612 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES AFTER TEST] CPU Usage: 0.00% | System Memory: 13085 MB used / 16068 MB total (81.43%) | JVM Heap: 37 MB used / 4018 MB max
+2026-02-23 15:16:15.612 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─
+2026-02-23 15:16:23.963 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ▶ STARTING TEST: AlertsTests.testJSPrompt
+2026-02-23 15:16:23.964 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Description: Verify entering text in a JS Prompt dialog
+2026-02-23 15:16:23.977 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES BEFORE TEST] CPU Usage: 43.85% | System Memory: 13132 MB used / 16068 MB total (81.73%) | JVM Heap: 42 MB used / 4018 MB max
+2026-02-23 15:16:24.288 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ■ PASSED ✓ : AlertsTests.testJSPrompt
+2026-02-23 15:16:24.288 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Test Execution Time: 323ms
+2026-02-23 15:16:24.316 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES AFTER TEST] CPU Usage: 73.38% | System Memory: 13193 MB used / 16068 MB total (82.11%) | JVM Heap: 43 MB used / 4018 MB max
+2026-02-23 15:16:24.316 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─
+2026-02-23 15:16:24.748 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ┌──────────────────────────────────────────────────────────────────┐
+2026-02-23 15:16:24.748 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  TEST CLASS FINISHED: AlertsTests
+2026-02-23 15:16:24.749 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  Class Execution Time: 34.831s
+2026-02-23 15:16:24.749 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - └──────────────────────────────────────────────────────────────────┘
+2026-02-23 15:16:24.760 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - [RESOURCES - AlertsTests END] CPU Usage: 87.38% | System Memory: 12921 MB used / 16068 MB total (80.41%) | JVM Heap: 44 MB used / 4018 MB max
+2026-02-23 15:16:24.762 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - 
+2026-02-23 15:16:24.762 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ┌──────────────────────────────────────────────────────────────────┐
+2026-02-23 15:16:24.762 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  TEST CLASS STARTED: DynamicLoadingTests
+2026-02-23 15:16:24.763 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  Full Class: com.automation.tests.DynamicLoadingTests
+2026-02-23 15:16:24.763 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - └──────────────────────────────────────────────────────────────────┘
+2026-02-23 15:16:24.763 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - [RESOURCES - DynamicLoadingTests START] CPU Usage: 0.00% | System Memory: 12921 MB used / 16068 MB total (80.41%) | JVM Heap: 44 MB used / 4018 MB max
+2026-02-23 15:16:36.072 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ▶ STARTING TEST: DynamicLoadingTests.testDynamicLoading
+2026-02-23 15:16:36.072 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Description: Verify dynamically loaded element appears after clicking Start
+2026-02-23 15:16:36.085 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES BEFORE TEST] CPU Usage: 59.33% | System Memory: 13170 MB used / 16068 MB total (81.96%) | JVM Heap: 49 MB used / 4018 MB max
+2026-02-23 15:16:41.490 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ■ PASSED ✓ : DynamicLoadingTests.testDynamicLoading
+2026-02-23 15:16:41.490 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     Test Execution Time: 5.418s
+2026-02-23 15:16:41.515 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -     [RESOURCES AFTER TEST] CPU Usage: 53.95% | System Memory: 13189 MB used / 16068 MB total (82.08%) | JVM Heap: 57 MB used / 4018 MB max
+2026-02-23 15:16:41.515 [INFO ] [main] com.automation.listeners.ExecutionTimeListener -   ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─
+2026-02-23 15:16:42.399 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ┌──────────────────────────────────────────────────────────────────┐
+2026-02-23 15:16:42.399 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  TEST CLASS FINISHED: DynamicLoadingTests
+2026-02-23 15:16:42.399 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - │  Class Execution Time: 17.637s
+2026-02-23 15:16:42.399 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - └──────────────────────────────────────────────────────────────────┘
+2026-02-23 15:16:42.404 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - [RESOURCES - DynamicLoadingTests END] CPU Usage: 82.34% | System Memory: 12839 MB used / 16068 MB total (79.90%) | JVM Heap: 58 MB used / 4018 MB max
+2026-02-23 15:16:42.405 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - 
+2026-02-23 15:16:42.405 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ╔══════════════════════════════════════════════════════════════════╗
+2026-02-23 15:16:42.405 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ║                    SUITE EXECUTION FINISHED                     ║
+2026-02-23 15:16:42.405 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ╠══════════════════════════════════════════════════════════════════╣
+2026-02-23 15:16:42.405 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ║  Suite Name      : Selenium Automation Suite
+2026-02-23 15:16:42.405 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ║  Total Duration  : 2m 24.252s
+2026-02-23 15:16:42.405 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ║  Tests Passed    : 10
+2026-02-23 15:16:42.406 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ║  Tests Failed    : 0
+2026-02-23 15:16:42.406 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ║  Tests Skipped   : 0
+2026-02-23 15:16:42.406 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ║  Total Tests     : 10
+2026-02-23 15:16:42.406 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ╠══════════════════════════════════════════════════════════════════╣
+2026-02-23 15:16:42.406 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ║  End Time        : 2026-02-23 15:16:42.405
+2026-02-23 15:16:42.406 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - ╚══════════════════════════════════════════════════════════════════╝
+2026-02-23 15:16:42.407 [INFO ] [main] com.automation.listeners.ExecutionTimeListener - 
+╔══════════════════════════════════════════════════════╗
+║           SYSTEM RESOURCE UTILIZATION                ║
+╠══════════════════════════════════════════════════════╣
+║  CPU Usage         : 0.00%
+║  System Memory Used: 12,839 MB / 16,068 MB (79.90%)
+║  Available Memory  : 3,229 MB
+║  JVM Heap Used     : 58 MB / 4,018 MB
+║  Available Cores   : 12
+╚══════════════════════════════════════════════════════╝

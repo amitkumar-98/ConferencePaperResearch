@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Selenium Automation Suite" parallel="false" verbose="2">
+
+    <listeners>
+        <listener class-name="com.automation.listeners.ExecutionTimeListener"/>
+    </listeners>
+
+    <test name="Login Tests">
+        <classes>
+            <class name="com.automation.tests.LoginTests"/>
+        </classes>
+    </test>
+
+    <test name="Checkbox Tests">
+        <classes>
+            <class name="com.automation.tests.CheckboxTests"/>
+        </classes>
+    </test>
+
+    <test name="Dropdown Tests">
+        <classes>
+            <class name="com.automation.tests.DropdownTests"/>
+        </classes>
+    </test>
+
+    <test name="JavaScript Alerts Tests">
+        <classes>
+            <class name="com.automation.tests.AlertsTests"/>
+        </classes>
+    </test>
+
+    <test name="Dynamic Loading Tests">
+        <classes>
+            <class name="com.automation.tests.DynamicLoadingTests"/>
+        </classes>
+    </test>
+
+</suite>

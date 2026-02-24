@@ -1,0 +1,111 @@
+2026-02-23 16:26:20,004 [INFO] Loaded mappings from C:\Users\guam2001\Downloads\SeleniumAutomation\MigrationTool\mappings.json
+2026-02-23 16:26:20,004 [INFO] ╔══════════════════════════════════════════════════════════════════╗
+2026-02-23 16:26:20,004 [INFO] ║     SELENIUM → PLAYWRIGHT MIGRATION TOOL                       ║
+2026-02-23 16:26:20,004 [INFO] ╠══════════════════════════════════════════════════════════════════╣
+2026-02-23 16:26:20,004 [INFO] ║  Source : C:\Users\guam2001\Downloads\SeleniumAutomation\src
+2026-02-23 16:26:20,004 [INFO] ║  Output : C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation
+2026-02-23 16:26:20,004 [INFO] ║  Mode   : LIVE MIGRATION
+2026-02-23 16:26:20,004 [INFO] ╚══════════════════════════════════════════════════════════════════╝
+
+2026-02-23 16:26:20,016 [INFO] Found 15 Java files to process.
+
+2026-02-23 16:26:20,018 [INFO] Generated Playwright pom.xml -> C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\pom.xml
+2026-02-23 16:26:20,024 [INFO] Copied: test\resources\log4j2.xml
+2026-02-23 16:26:20,029 [INFO] Copied root file: testng.xml
+2026-02-23 16:26:20,031 [INFO] Copied root file: config.properties
+2026-02-23 16:26:20,031 [INFO] 
+============================================================
+2026-02-23 16:26:20,031 [INFO] Processing: main\java\com\automation\pages\AlertsPage.java
+2026-02-23 16:26:20,032 [INFO] ============================================================
+2026-02-23 16:26:20,054 [INFO] Migrating [PAGE_OBJECT]: AlertsPage.java
+2026-02-23 16:26:20,054 [WARNING] AlertsPage.java: Alert/Dialog handling requires manual review. Playwright uses event-based dialog handling (page.onDialog) instead of switchTo().alert().
+2026-02-23 16:26:20,054 [INFO] Written: C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\main\java\com\automation\pages\AlertsPage.java
+2026-02-23 16:26:20,054 [INFO] 
+============================================================
+2026-02-23 16:26:20,054 [INFO] Processing: main\java\com\automation\pages\CheckboxPage.java
+2026-02-23 16:26:20,054 [INFO] ============================================================
+2026-02-23 16:26:20,105 [INFO] Migrating [PAGE_OBJECT]: CheckboxPage.java
+2026-02-23 16:26:20,107 [INFO] Written: C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\main\java\com\automation\pages\CheckboxPage.java
+2026-02-23 16:26:20,107 [INFO] 
+============================================================
+2026-02-23 16:26:20,107 [INFO] Processing: main\java\com\automation\pages\DropdownPage.java
+2026-02-23 16:26:20,107 [INFO] ============================================================
+2026-02-23 16:26:20,163 [INFO] Migrating [PAGE_OBJECT]: DropdownPage.java
+2026-02-23 16:26:20,168 [INFO] Written: C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\main\java\com\automation\pages\DropdownPage.java
+2026-02-23 16:26:20,168 [INFO] 
+============================================================
+2026-02-23 16:26:20,169 [INFO] Processing: main\java\com\automation\pages\DynamicLoadingPage.java
+2026-02-23 16:26:20,169 [INFO] ============================================================
+2026-02-23 16:26:20,224 [INFO] Migrating [PAGE_OBJECT]: DynamicLoadingPage.java
+2026-02-23 16:26:20,227 [INFO] Written: C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\main\java\com\automation\pages\DynamicLoadingPage.java
+2026-02-23 16:26:20,227 [INFO] 
+============================================================
+2026-02-23 16:26:20,227 [INFO] Processing: main\java\com\automation\pages\HomePage.java
+2026-02-23 16:26:20,227 [INFO] ============================================================
+2026-02-23 16:26:20,264 [INFO] Migrating [PAGE_OBJECT]: HomePage.java
+2026-02-23 16:26:20,266 [INFO] Written: C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\main\java\com\automation\pages\HomePage.java
+2026-02-23 16:26:20,266 [INFO] 
+============================================================
+2026-02-23 16:26:20,266 [INFO] Processing: main\java\com\automation\pages\LoginPage.java
+2026-02-23 16:26:20,266 [INFO] ============================================================
+2026-02-23 16:26:20,331 [INFO] Migrating [PAGE_OBJECT]: LoginPage.java
+2026-02-23 16:26:20,347 [INFO] Written: C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\main\java\com\automation\pages\LoginPage.java
+2026-02-23 16:26:20,354 [INFO] 
+============================================================
+2026-02-23 16:26:20,361 [INFO] Processing: main\java\com\automation\utils\ConfigReader.java
+2026-02-23 16:26:20,363 [INFO] ============================================================
+2026-02-23 16:26:20,423 [INFO] Migrating [OTHER]: ConfigReader.java
+2026-02-23 16:26:20,424 [INFO]   Skipping (no Selenium code detected): C:\Users\guam2001\Downloads\SeleniumAutomation\src\main\java\com\automation\utils\ConfigReader.java
+2026-02-23 16:26:20,436 [INFO] Written: C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\main\java\com\automation\utils\ConfigReader.java
+2026-02-23 16:26:20,444 [INFO] 
+============================================================
+2026-02-23 16:26:20,450 [INFO] Processing: main\java\com\automation\utils\SystemResourceUtil.java
+2026-02-23 16:26:20,458 [INFO] ============================================================
+2026-02-23 16:26:20,532 [INFO] Migrating [OTHER]: SystemResourceUtil.java
+2026-02-23 16:26:20,544 [INFO]   Skipping (no Selenium code detected): C:\Users\guam2001\Downloads\SeleniumAutomation\src\main\java\com\automation\utils\SystemResourceUtil.java
+2026-02-23 16:26:20,549 [INFO] Written: C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\main\java\com\automation\utils\SystemResourceUtil.java
+2026-02-23 16:26:20,553 [INFO] 
+============================================================
+2026-02-23 16:26:20,556 [INFO] Processing: test\java\com\automation\base\BaseTest.java
+2026-02-23 16:26:20,559 [INFO] ============================================================
+2026-02-23 16:26:20,567 [INFO] Migrating [BASE_TEST]: BaseTest.java
+2026-02-23 16:26:20,576 [INFO] Written: C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\test\java\com\automation\base\BaseTest.java
+2026-02-23 16:26:20,579 [INFO] 
+============================================================
+2026-02-23 16:26:20,581 [INFO] Processing: test\java\com\automation\listeners\ExecutionTimeListener.java
+2026-02-23 16:26:20,584 [INFO] ============================================================
+2026-02-23 16:26:20,642 [INFO] Migrating [OTHER]: ExecutionTimeListener.java
+2026-02-23 16:26:20,646 [INFO]   Skipping (no Selenium code detected): C:\Users\guam2001\Downloads\SeleniumAutomation\src\test\java\com\automation\listeners\ExecutionTimeListener.java
+2026-02-23 16:26:20,651 [INFO] Written: C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\test\java\com\automation\listeners\ExecutionTimeListener.java
+2026-02-23 16:26:20,655 [INFO] 
+============================================================
+2026-02-23 16:26:20,657 [INFO] Processing: test\java\com\automation\tests\AlertsTests.java
+2026-02-23 16:26:20,658 [INFO] ============================================================
+2026-02-23 16:26:20,702 [INFO] Migrating [TEST_CLASS]: AlertsTests.java
+2026-02-23 16:26:20,713 [INFO] Written: C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\test\java\com\automation\tests\AlertsTests.java
+2026-02-23 16:26:20,713 [INFO] 
+============================================================
+2026-02-23 16:26:20,716 [INFO] Processing: test\java\com\automation\tests\CheckboxTests.java
+2026-02-23 16:26:20,716 [INFO] ============================================================
+2026-02-23 16:26:20,796 [INFO] Migrating [TEST_CLASS]: CheckboxTests.java
+2026-02-23 16:26:20,804 [INFO] Written: C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\test\java\com\automation\tests\CheckboxTests.java
+2026-02-23 16:26:20,807 [INFO] 
+============================================================
+2026-02-23 16:26:20,809 [INFO] Processing: test\java\com\automation\tests\DropdownTests.java
+2026-02-23 16:26:20,809 [INFO] ============================================================
+2026-02-23 16:26:20,863 [INFO] Migrating [TEST_CLASS]: DropdownTests.java
+2026-02-23 16:26:20,870 [INFO] Written: C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\test\java\com\automation\tests\DropdownTests.java
+2026-02-23 16:26:20,874 [INFO] 
+============================================================
+2026-02-23 16:26:20,875 [INFO] Processing: test\java\com\automation\tests\DynamicLoadingTests.java
+2026-02-23 16:26:20,879 [INFO] ============================================================
+2026-02-23 16:26:20,910 [INFO] Migrating [TEST_CLASS]: DynamicLoadingTests.java
+2026-02-23 16:26:20,912 [INFO] Written: C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\test\java\com\automation\tests\DynamicLoadingTests.java
+2026-02-23 16:26:20,913 [INFO] 
+============================================================
+2026-02-23 16:26:20,914 [INFO] Processing: test\java\com\automation\tests\LoginTests.java
+2026-02-23 16:26:20,916 [INFO] ============================================================
+2026-02-23 16:26:20,961 [INFO] Migrating [TEST_CLASS]: LoginTests.java
+2026-02-23 16:26:20,967 [INFO] Written: C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\test\java\com\automation\tests\LoginTests.java
+2026-02-23 16:26:21,154 [INFO] 
+Detailed report saved to: C:\Users\guam2001\Downloads\SeleniumAutomation\PlaywrightAutomation\MIGRATION_REPORT.txt
